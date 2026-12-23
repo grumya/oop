@@ -2,6 +2,7 @@ package ru.nsu.msafonova1.blackjack;
 
 import java.util.ArrayList;
 import java.util.Collections;
+import java.util.EnumSet;
 import java.util.List;
 
 /**
@@ -16,8 +17,9 @@ public class Deck {
     public Deck() {
         cards = new ArrayList<>();
 
-        for (Suit suit : Suit.values()) {
-            for (Rank rank : Rank.values()) {
+        EnumSet<Rank> ranks = EnumSet.allOf(Rank.class);
+        for (Suit suit : EnumSet.allOf(Suit.class)) {
+            for (Rank rank : ranks) {
                 cards.add(new Card(rank, suit));
             }
         }

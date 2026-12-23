@@ -58,7 +58,7 @@ class DeckTest {
     void shouldThrowExceptionWhenDrawingFromEmptyDeck() {
         Deck deck = new Deck();
 
-        for (int i = 0; i < 52; i++) {
+        for (int cardIndex = 0; cardIndex < 52; cardIndex++) {
             deck.draw();
         }
 

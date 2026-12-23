@@ -124,9 +124,9 @@ public class Main {
 
             // Спрашиваем, хочет ли игрок продолжить
             System.out.println("Play another round? (1 - Yes, 0 - No):");
-            int againChoice = scanner.nextInt();
+            int playAgainChoice = scanner.nextInt();
 
-            if (againChoice == 1) {
+            if (playAgainChoice == 1) {
                 roundNumber++;
             } else {
                 playAgain = false;

@@ -52,19 +52,19 @@ public class Hand {
      */
     public int getValue() {
         int value = 0;
-        int aces = 0;
+        int aceCount = 0;
 
         for (Card card : cards) {
             value += card.getValue();
 
             if (card.getRank() == Rank.ACE) {
-                aces++;
+                aceCount++;
             }
         }
 
-        while (value > 21 && aces > 0) {
+        while (value > 21 && aceCount > 0) {
             value -= 10;
-            aces--;
+            aceCount--;
         }
 
         return value;
