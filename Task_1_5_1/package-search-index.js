@@ -1,1 +1,1 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.nsu.msafonova1.task151"}];updateSearchResults();
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.nsu.msafonova1.task151"},{"l":"ru.nsu.msafonova1.task151.block"},{"l":"ru.nsu.msafonova1.task151.link"},{"l":"ru.nsu.msafonova1.task151.list"},{"l":"ru.nsu.msafonova1.task151.table"},{"l":"ru.nsu.msafonova1.task151.text"}];updateSearchResults();
