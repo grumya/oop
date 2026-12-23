@@ -1,6 +1,7 @@
-package ru.nsu.msafonova1.task151;
+package ru.nsu.msafonova1.task151.block;
 
 import java.util.List;
+import ru.nsu.msafonova1.task151.Element;
 
 /** Заголовок Markdown со знаками решётки. */
 public final class Heading extends Element {

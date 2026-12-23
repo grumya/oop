@@ -1,7 +1,9 @@
-package ru.nsu.msafonova1.task151;
+package ru.nsu.msafonova1.task151.link;
 
 import java.util.List;
 import java.util.Objects;
+import ru.nsu.msafonova1.task151.Element;
+import ru.nsu.msafonova1.task151.text.Text;
 
 /** Изображение в Markdown. */
 public final class Image extends Element {
@@ -29,6 +31,6 @@ public final class Image extends Element {
 
     @Override
     public String toString() {
-        return "![" + Text.escape(text) + "](" + Link.formatDestination(destination) + ")";
+        return "![" + new Text(text) + "](" + Link.formatDestination(destination) + ")";
     }
 }

@@ -1,6 +1,7 @@
-package ru.nsu.msafonova1.task151;
+package ru.nsu.msafonova1.task151.block;
 
 import java.util.Objects;
+import ru.nsu.msafonova1.task151.Element;
 
 /** Блочная цитата. */
 public final class Quote extends Element {

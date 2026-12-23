@@ -1,7 +1,8 @@
-package ru.nsu.msafonova1.task151;
+package ru.nsu.msafonova1.task151.list;
 
 import java.util.List;
 import java.util.Objects;
+import ru.nsu.msafonova1.task151.Element;
 
 /** Пункт списка задач с флажком. */
 public final class Task extends Element {

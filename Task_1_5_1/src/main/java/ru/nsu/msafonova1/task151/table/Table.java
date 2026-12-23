@@ -1,38 +1,15 @@
-package ru.nsu.msafonova1.task151;
+package ru.nsu.msafonova1.task151.table;
 
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
 import java.util.stream.Collectors;
+import ru.nsu.msafonova1.task151.Element;
+import ru.nsu.msafonova1.task151.text.Text;
 
 /** Таблица Markdown с заголовком и выравниванием столбцов. */
 public final class Table extends Element {
-    /** Варианты выравнивания столбцов. */
-    public enum Alignment {
-        /** Выравнивание по умолчанию. */
-        DEFAULT("---"),
-        /** Выравнивание по левому краю. */
-        LEFT(":---"),
-        /** Выравнивание по центру. */
-        CENTER(":---:"),
-        /** Выравнивание по правому краю. */
-        RIGHT("---:");
-
-        private final String marker;
-
-        Alignment(String marker) {
-            this.marker = marker;
-        }
-    }
-
-    /** Выравнивает столбец по левому краю. */
-    public static final Alignment ALIGN_LEFT = Alignment.LEFT;
-    /** Выравнивает столбец по центру. */
-    public static final Alignment ALIGN_CENTER = Alignment.CENTER;
-    /** Выравнивает столбец по правому краю. */
-    public static final Alignment ALIGN_RIGHT = Alignment.RIGHT;
-
     private final List<List<Element>> rows;
     private final List<Alignment> alignments;
 
@@ -51,7 +28,7 @@ public final class Table extends Element {
         List<String> lines = rows.stream().map(row -> row.stream()
                 .map(Table::formatCell).collect(Collectors.joining(" | ", "| ", " |")))
                 .collect(Collectors.toList());
-        lines.add(1, alignments.stream().map(alignment -> alignment.marker)
+        lines.add(1, alignments.stream().map(Alignment::marker)
                 .collect(Collectors.joining(" | ", "| ", " |")));
         return String.join("\n", lines);
     }

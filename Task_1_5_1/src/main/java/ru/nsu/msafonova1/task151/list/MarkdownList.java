@@ -1,8 +1,9 @@
-package ru.nsu.msafonova1.task151;
+package ru.nsu.msafonova1.task151.list;
 
 import java.util.ArrayList;
 import java.util.List;
 import java.util.StringJoiner;
+import ru.nsu.msafonova1.task151.Element;
 
 /** Нумерованный или маркированный список Markdown. */
 public final class MarkdownList extends Element {

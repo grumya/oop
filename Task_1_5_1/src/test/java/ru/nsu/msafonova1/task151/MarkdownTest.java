@@ -5,6 +5,16 @@ import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import org.junit.jupiter.api.Test;
+import ru.nsu.msafonova1.task151.block.Heading;
+import ru.nsu.msafonova1.task151.block.Quote;
+import ru.nsu.msafonova1.task151.link.Image;
+import ru.nsu.msafonova1.task151.link.Link;
+import ru.nsu.msafonova1.task151.list.MarkdownList;
+import ru.nsu.msafonova1.task151.list.Task;
+import ru.nsu.msafonova1.task151.table.Alignment;
+import ru.nsu.msafonova1.task151.table.Table;
+import ru.nsu.msafonova1.task151.text.CodeBlock;
+import ru.nsu.msafonova1.task151.text.Text;
 
 class MarkdownTest {
     @Test
@@ -64,7 +74,7 @@ class MarkdownTest {
     @Test
     void formatsTableUsingAssignmentExample() {
         Table.Builder builder = new Table.Builder()
-                .withAlignments(Table.ALIGN_RIGHT, Table.ALIGN_LEFT)
+                .withAlignments(Alignment.RIGHT, Alignment.LEFT)
                 .withRowLimit(8)
                 .addRow("Index", "Random");
 
@@ -97,7 +107,7 @@ class MarkdownTest {
         assertThrows(IllegalStateException.class,
                 () -> new Table.Builder().withRowLimit(1).addRow("Name").addRow("A"));
         assertThrows(IllegalStateException.class,
-                () -> new Table.Builder().withAlignments(Table.ALIGN_CENTER)
+                () -> new Table.Builder().withAlignments(Alignment.CENTER)
                         .addRow("Name", "Code").build());
     }
 

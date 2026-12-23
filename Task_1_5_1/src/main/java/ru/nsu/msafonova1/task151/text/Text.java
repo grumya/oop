@@ -1,6 +1,7 @@
-package ru.nsu.msafonova1.task151;
+package ru.nsu.msafonova1.task151.text;
 
 import java.util.Objects;
+import ru.nsu.msafonova1.task151.Element;
 
 /** Обычный текст и варианты его строчного форматирования в Markdown. */
 public class Text extends Element {

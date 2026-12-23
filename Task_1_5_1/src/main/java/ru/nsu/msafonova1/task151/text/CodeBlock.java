@@ -1,7 +1,8 @@
-package ru.nsu.msafonova1.task151;
+package ru.nsu.msafonova1.task151.text;
 
 import java.util.List;
 import java.util.Objects;
+import ru.nsu.msafonova1.task151.Element;
 
 /** Блок кода, ограниченный обратными кавычками. */
 public final class CodeBlock extends Element {

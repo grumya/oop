@@ -1,7 +1,9 @@
-package ru.nsu.msafonova1.task151;
+package ru.nsu.msafonova1.task151.link;
 
 import java.util.List;
 import java.util.Objects;
+import ru.nsu.msafonova1.task151.Element;
+import ru.nsu.msafonova1.task151.text.Text;
 
 /** Ссылка в Markdown. */
 public final class Link extends Element {
@@ -29,7 +31,7 @@ public final class Link extends Element {
 
     @Override
     public String toString() {
-        return "[" + Text.escape(text) + "](" + Link.formatDestination(destination) + ")";
+        return "[" + new Text(text) + "](" + Link.formatDestination(destination) + ")";
     }
 
     static String formatDestination(String destination) {
